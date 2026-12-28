@@ -1,0 +1,9 @@
+# Aturan untuk Pot Pluck
+- appName: Pot Pluck
+  packageName: com.xltakegame.potpluck
+  skipTexts:
+    - text: Lewati
+    - text: Lewati Iklan
+    - text: Skip
+    - text: Skip Ad
+    - text: Tutup
