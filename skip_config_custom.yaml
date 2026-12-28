@@ -7,3 +7,9 @@
     - text: Skip
     - text: Skip Ad
     - text: Tutup
+
+# Jendela Google Play dari iklan (posisi X masih perkiraan)
+- appName: Google Play Store
+  packageName: com.android.vending
+  skipBounds:
+    - bound: 1081,669,1181,769
